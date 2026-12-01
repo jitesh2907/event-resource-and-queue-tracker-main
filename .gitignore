@@ -1,0 +1,22 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+.vercel/
+
+# Local SQLite DB & Uploaded Inspection Photos
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+
+# Environment & Logs
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

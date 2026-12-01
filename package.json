@@ -1,0 +1,31 @@
+{
+  "name": "event-resource-queue-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "description": "Smart Event & Lab Resource Queue Tracker with Anti-Spoofing Verification, Fairness Automation, and Equipment Health Workflows",
+  "scripts": {
+    "dev": "node ./node_modules/concurrently/dist/bin/concurrently.js -n API,WEB -c cyan,green \"node --watch server/index.js\" \"node ./node_modules/vite/bin/vite.js\"",
+    "server": "node server/index.js",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5"
+  }
+}

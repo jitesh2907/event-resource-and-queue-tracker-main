@@ -1,0 +1,16 @@
+{
+  "name": "LabPulse — Event Resource & Queue Tracker",
+  "short_name": "LabPulse",
+  "description": "Offline-first lab resource & multi-stage event tracker with rotating QR verification, standby auto-claim, and equipment health meters.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
